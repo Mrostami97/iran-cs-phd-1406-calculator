@@ -1,0 +1,33 @@
+﻿{
+    "description":  "Zero-dependency JavaScript (ESM) and Python calculator implementing official 1406 Iranian PhD entrance exam (regphd1406.pdf) written 1-5-5 weights (GMAT removed) and Stage-2 50/50 \u0026 30/70 interview scoring for Friday 16 Bahman 1405. Interactive PhD 1406 Hub \u0026 177 hosted PDF booklets: https://kunkurcomputer.ir/phd",
+    "upload_type":  "software",
+    "related_identifiers":  [
+                                {
+                                    "scheme":  "url",
+                                    "relation":  "isSupplementTo",
+                                    "identifier":  "https://kunkurcomputer.ir/phd"
+                                },
+                                {
+                                    "scheme":  "url",
+                                    "relation":  "isDocumentedBy",
+                                    "identifier":  "https://kunkurcomputer.ir/guides/phd-computer-exam-changes-1406"
+                                }
+                            ],
+    "creators":  [
+                     {
+                         "affiliation":  "Konkur Computer (kunkurcomputer.ir)",
+                         "name":  "Rostami, Mohammad"
+                     }
+                 ],
+    "keywords":  [
+                     "PhD",
+                     "Iran",
+                     "Computer Science",
+                     "Score Calculator",
+                     "Open Source",
+                     "JavaScript",
+                     "Python"
+                 ],
+    "title":  "Iran PhD Computer Science \u0026 Engineering 1406 Official Score \u0026 Interview Calculator (Sets 2354, 2358, 2247 — GMAT Removed)",
+    "license":  "mit"
+}
