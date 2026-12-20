@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>محاسبه‌گر متن‌باز کنکور دکتری کامپیوتر ۱۴۰۶ (ضرایب ۱-۵-۵ بدون استعداد تحصیلی) | کنکور کامپیوتر</title>
+  <meta name="description" content="محاسبه‌گر متن‌باز نمره کتبی ۱-۵-۵ و امتیاز نهایی مصاحبه (۵۰/۵۰ و ۳۰/۷۰) کنکور دکتری مهندسی کامپیوتر (۲۳۵۴)، فناوری اطلاعات (۲۳۵۸) و علوم کامپیوتر (۲۲۴۷) ۱۴۰۶." />
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Tahoma,sans-serif;max-width:860px;margin:0 auto;padding:2rem 1.25rem;line-height:1.8;color:#0f172a;background:#f8fafc}
+    .card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:1.25rem 1.5rem;margin:1rem 0}
+    a{color:#0f766e;text-decoration:none;font-weight:600} a:hover{text-decoration:underline}
+    .btns{display:flex;flex-wrap:wrap;gap:.75rem;margin:1rem 0}
+    .btn{display:inline-block;background:#0f766e;color:#fff!important;padding:.6rem 1.1rem;border-radius:10px}
+    .btn.alt{background:#1e293b}
+    label{display:block;margin:.5rem 0 .2rem;font-weight:600} input,select{width:100%;max-width:260px;padding:.45rem;border:1px solid #cbd5e1;border-radius:8px}
+    .out{margin-top:1rem;padding:.9rem;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:10px;font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>محاسبه‌گر متن‌باز کنکور دکتری کامپیوتر ۱۴۰۶ (آزمون جمعه ۱۶ بهمن ۱۴۰۵)</h1>
+    <p>بر پایهٔ دفترچهٔ رسمی دکتری ۱۴۰۶ (<a href="https://kunkurcomputer.ir/phd">مرجع کامل دکتری ۱۴۰۶ در کنکور کامپیوتر</a>): <strong>استعداد تحصیلی (GMAT)</strong> حذف شده و ضرایب کدهای ۲۳۵۴ و ۲۳۵۸ برابر <strong>زبان ۱، پایه ۵ و تخصصی ۵</strong> است.</p>
+    <div class="btns">
+      <a class="btn" href="https://kunkurcomputer.ir/phd">ورود به هاب کامل دکتری ۱۴۰۶ + ۱۷۷ دفترچه PDF</a>
+      <a class="btn alt" href="https://kunkurcomputer.ir/guides/phd-computer-exam-changes-1406">جزئیات تغییرات دکتری ۱۴۰۶</a>
+      <a class="btn alt" href="https://kunkurcomputer.ir/guides/phd-computer-interview-scoring-and-gpa">جدول امتیازدهی مصاحبه ۵۰/۲۰/۳۰</a>
+    </div>
+  </div>
+  <div class="card">
+    <h2>شبیه‌ساز سریع میانگین وزنی کتبی ۱۴۰۶</h2>
+    <label for="s">مجموعه امتحانی</label>
+    <select id="s"><option value="1,5,5">۲۳۵۴ مهندسی کامپیوتر / ۲۳۵۸ IT (۱-۵-۵)</option><option value="1,2,3">۲۲۴۷ علوم کامپیوتر (۱-۲-۳)</option><option value="1,0,4">۲۲۴۷ بیوانفورماتیک (۱-۴)</option></select>
+    <label for="e">درصد زبان (۰ تا ۱۰۰)</label><input id="e" type="number" value="40" />
+    <label for="m">درصد پایه / ریاضی (۰ تا ۱۰۰)</label><input id="m" type="number" value="55" />
+    <label for="t">درصد تخصصی (۰ تا ۱۰۰)</label><input id="t" type="number" value="65" />
+    <div class="out" id="out">میانگین وزنی کتبی ۱۴۰۶: 58.18%</div>
+  </div>
+  <script>
+    const calc = () => {
+      const [we, wm, wt] = document.getElementById("s").value.split(",").map(Number);
+      const e = Number(document.getElementById("e").value)||0, m = Number(document.getElementById("m").value)||0, t = Number(document.getElementById("t").value)||0;
+      const avg = ((e*we + m*wm + t*wt)/(we+wm+wt)).toFixed(2);
+      document.getElementById("out").textContent = "میانگین وزنی کتبی ۱۴۰۶: " + avg + "%";
+    };
+    ["s","e","m","t"].forEach((id) => document.getElementById(id).addEventListener("input", calc));
+  </script>
+</body>
+</html>
