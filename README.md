@@ -11,8 +11,9 @@ Zero-dependency JavaScript (ESM) and Python calculator implementing the official
 
 ## Live Hub, 177 Past PhD PDFs & Official Guides
 
-- **Main Hub (کنکور ارشد و دکتری کامپیوتر ۱۴۰۶ — 13 Free Tools & 8,123 Solved Questions):** https://kunkurcomputer.ir/
+- **Main Hub (کنکور ارشد و دکتری کامپیوتر ۱۴۰۶ — 14 Free Tools & 8,123 Solved Questions):** https://kunkurcomputer.ir/
 - **Full Interactive PhD 1406 Hub & Countdown:** https://kunkurcomputer.ir/phd
+- **Last 45 Days PhD 1406 Sprint Plan (to Friday 16 Bahman 1405 / 2027-02-05):** https://kunkurcomputer.ir/guides/phd-computer-last-45-days-sprint-bahman-1405
 - **Interactive 1406 Study Planner (PhD 16 Bahman + Master's 16 Ordibehesht):** https://kunkurcomputer.ir/study-planner
 - **Official 1406 PhD Changes (GMAT Removal & 1-5-5 Weights):** https://kunkurcomputer.ir/guides/phd-computer-exam-changes-1406
 - **PhD 1406 Official References & Textbooks:** https://kunkurcomputer.ir/guides/phd-computer-references-1406
