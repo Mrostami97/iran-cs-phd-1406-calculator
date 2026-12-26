@@ -35,3 +35,10 @@ const written = weightedWritten1406("2354", { english: 40, math: 55, specialized
 const total = stage2FinalScore({ writtenScore100: written, cvAndGpaScore20: 14, interviewScore30: 24 });
 // => 67.09 / 100
 ```
+
+## New Urgent 16-Bahman 1405 PhD & IT-2358 Mastery Guides on [kunkurcomputer.ir](https://kunkurcomputer.ir/)
+
+- [**PhD 1406 Exam Card (13–15 Bahman), Preliminary Scorecard & Interview Timeline**](https://kunkurcomputer.ir/guides/phd-computer-registration-card-and-results-1406) — Complete step-by-step schedule from 16 Bahman 1405 exam day to Shahrivar final results.
+- [**Computer Networks Mastery Guide (Set 1276 IT & PhD 2358)**](https://kunkurcomputer.ir/guides/it-1276-computer-networks-routing-tcp-and-security-1406) — Subnetting CIDR, TCP congestion control, OSPF/BGP & security formulas.
+- [**Databases Mastery Guide (Set 1276 IT & PhD 2358)**](https://kunkurcomputer.ir/guides/it-1276-databases-transactions-acid-indexing-and-sql-1406) — 3NF/BCNF normalization, B+-Tree formulas, ACID, Conflict Serializability & Strict 2PL.
+- [**75-Min US PhD Apply & AI Seminar + Verified Audio Proof (Michigan Tech PhD)**](https://kunkurcomputer.ir/evidence#bahmani-michigan-tech) · [**Free-First Courses & 8,123-Question Bank**](https://kunkurcomputer.ir/products)
