@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the Iran CS/CE/IT PhD 1406 Written (1-5-5) & Interview (50/50) Score Calculator, please cite it as below."
+title: "Iran Computer Engineering, IT & CS PhD 1406 Written (1-5-5) & Interview Score Simulator"
+type: software
+authors:
+  - family-names: "Rostami"
+    given-names: "Mohammad"
+    affiliation: "Konkur Computer (kunkurcomputer.ir)"
+version: "1.1.0"
+date-released: "2026-12-26"
+license: "MIT"
+url: "https://kunkurcomputer.ir/phd"
+repository-code: "https://github.com/Mrostami97/iran-cs-phd-1406-calculator"
+keywords:
+  - phd
+  - konkur
+  - computer-science
+  - calculator
+  - iran
