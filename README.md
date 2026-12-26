@@ -20,6 +20,9 @@ Zero-dependency JavaScript (ESM) and Python calculator implementing the official
 - **PhD Interview Scoring Table (50/20/30) & GPA Impact:** https://kunkurcomputer.ir/guides/phd-computer-interview-scoring-and-gpa
 - **177 Hosted Past PhD Exam Booklets & Keys (1391–1405):** https://kunkurcomputer.ir/guides/booklets-and-answer-keys
 - **Iran CS Master's & PhD Universities Hub:** https://kunkurcomputer.ir/universities
+- **75-Min PhD Apply & AI Seminar (Michigan Tech PhD, USA) + Student Audio Proof:** https://kunkurcomputer.ir/evidence#bahmani-michigan-tech
+- **Anonymized Iran CS PhD & MSc Apply Dataset (1,136 Decisions, 50 Universities):** https://kunkurcomputer.ir/apply ([Open Data Repo](https://github.com/Mrostami97/iran-cs-apply-1136-open-data))
+- **137 High-Frequency 1406 Syllabus Topics Hub (8,199 Questions):** https://kunkurcomputer.ir/topics
 - **GitHub Pages Demo:** https://mrostami97.github.io/iran-cs-phd-1406-calculator/
 
 ## Quick Usage (Node.js)
